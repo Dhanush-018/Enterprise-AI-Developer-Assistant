@@ -1,0 +1,29 @@
+# Python
+backend/venv/
+__pycache__/
+*.py[cod]
+
+# Environment
+.env
+.env.*
+
+# VS Code
+.vscode/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Uploaded documents
+backend/app/uploads/
+
+# Vector databases
+backend/chroma_db/
+backend/vector_db/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
